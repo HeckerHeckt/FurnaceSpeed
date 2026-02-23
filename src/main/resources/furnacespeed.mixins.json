@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.furnacespeed.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "furnacespeed.refmap.json",
+  "mixins": [
+    "AbstractFurnaceBlockEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
